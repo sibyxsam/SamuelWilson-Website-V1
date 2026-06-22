@@ -1,0 +1,17 @@
+node_modules/
+temporary screenshots/
+.cache/
+*.log
+
+# Dev tools — not needed for deployment
+.claude/
+CLAUDE.md
+screenshot.mjs
+serve.mjs
+package.json
+package-lock.json
+Website_Assets
+
+# Reference/inspiration images
+TresMarieFullPage.png
+HeroSectionPageInspiration.jpg
